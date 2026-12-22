@@ -13,15 +13,13 @@ Built by **Ignesh Sri Vacchav** — B.Tech CSE (AI), SRM Ramapuram, Chennai.
 
 ## Screenshots
 
-Clean UI recreations of the site's key screens, made for this case study —
-no client photos or assets are copied here. See the real thing at
-[rayzen.in](https://www.rayzen.in).
+Actual screenshots of the live site at [rayzen.in](https://www.rayzen.in).
 
-![Rayzen Stays home — rooms, rating and WhatsApp booking](docs/screenshots/home.svg)
+![Rayzen Stays home — rooms, rating and WhatsApp booking](docs/screenshots/home.png)
 
-![Rooms, gallery and Google reviews](docs/screenshots/rooms-reviews.svg)
+![Rooms, gallery and Google reviews](docs/screenshots/rooms-reviews.png)
 
-![Mobile booking, location, FAQ and house rules](docs/screenshots/mobile-booking.svg)
+![Mobile booking, location, FAQ and house rules](docs/screenshots/mobile-booking.png)
 
 ## The problem
 
